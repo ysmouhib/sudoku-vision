@@ -2,7 +2,7 @@
 
 Reads an image of a sudoku with handwritten digits, recognizes each cell with a small convolutional network, and solves the puzzle with a SAT solver. When the network misreads a digit, logic repairs the reading: MaxSAT finds the most probable reading, according to the network, that obeys the sudoku rules and has exactly one solution.
 
-Builds on [sudoku-sat](https://github.com/ysmouhib/sudoku-sat).
+Builds on [sudoku-sat](https://github.com/ysmouhib/sudoku-sat). Exploratory neuro-symbolic prototype pairing neural digit probabilities with MaxSAT constraint repair (implementation accelerated with AI coding tools).
 
 ![From image to solution](results/demo.png)
 
